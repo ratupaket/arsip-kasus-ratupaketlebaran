@@ -396,9 +396,6 @@ function openCase(id) {
     <div class="case-documents">${documents}</div>
 
     <div class="dialog-note">
-      Arsip ini merupakan catatan internal pengelola. Pastikan kronologi,
-      bukti, dan keputusan telah diperiksa. Batasi akses dokumen identitas
-      dan data pribadi hanya untuk pihak yang berwenang.
     </div>
   `;
 
