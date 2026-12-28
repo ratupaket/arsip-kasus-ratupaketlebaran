@@ -13,9 +13,9 @@ const cases = [
     category: "Arsip penyelesaian kasus",
     status: "Selesai — daftar hitam internal",
     summary: "Arsip dokumentasi kasus Wiwin Winingsih yang telah dinyatakan selesai menurut catatan pengelola.",
-    chronology: "Kronologi belum diisi. Tambahkan urutan kejadian, tanggal, dan informasi berdasarkan catatan yang terverifikasi.",
-    solution: "Rincian penyelesaian belum diisi. Tambahkan tindakan yang benar-benar telah dilakukan oleh pengelola.",
-    outcome: "Status internal: selesai dan masuk daftar hitam internal Ratu Paket Lebaran. Lengkapi tanggal serta dasar keputusan sesuai dokumentasi yang tersedia.",
+    chronology: "-",
+    solution: "-",
+    outcome: "Status internal: selesai dan masuk daftar hitam internal Ratu Paket Lebaran.",
     documents: [
       {
         title: "Dokumentasi identitas Wiwin Winingsih",
@@ -37,9 +37,9 @@ const cases = [
     category: "Arsip penyelesaian kasus",
     status: "Selesai — daftar hitam internal",
     summary: "Arsip identitas Siti Nurjanah, identitas suami, dan formulir kerja sama reseller Ratu Paket Lebaran periode 2024–2025.",
-    chronology: "Arsip memuat dokumen identitas dan formulir kerja sama reseller. Lengkapi kronologi permasalahan berdasarkan catatan yang terverifikasi.",
-    solution: "Rincian penyelesaian perlu dilengkapi berdasarkan tindakan yang benar-benar telah dilakukan oleh pengelola.",
-    outcome: "Status internal: selesai dan masuk daftar hitam internal Ratu Paket Lebaran. Pastikan dasar keputusan dan dokumentasi pendukung tersimpan.",
+    chronology: "-",
+    solution: "-",
+    outcome: "Status internal: selesai dan masuk daftar hitam internal Ratu Paket Lebaran.",
     documents: [
       {
         title: "KTP Siti Nurjanah",
@@ -67,8 +67,8 @@ const cases = [
     status: "Selesai — daftar hitam internal",
     summary: "Arsip surat pernyataan Nur Endang mengenai status reseller Ratu Paket Lebaran dan pernyataan terkait setoran uang.",
     chronology: "Berdasarkan surat pernyataan bertanggal 25 Januari 2025, yang bersangkutan menyatakan bahwa dirinya bukan reseller Ratu Paket Lebaran karena tidak mengikuti aturan yang berlaku dan uang yang harus disetorkan tidak disetorkan. Informasi lanjutan perlu dilengkapi dari catatan yang terverifikasi.",
-    solution: "Rincian penyelesaian perlu dilengkapi berdasarkan bukti dan catatan pengelola.",
-    outcome: "Status internal: selesai dan masuk daftar hitam internal Ratu Paket Lebaran. Simpan dasar keputusan dan dokumentasi pendukung.",
+    solution: "-",
+    outcome: "Status internal: selesai dan masuk daftar hitam internal Ratu Paket Lebaran.",
     documents: [
       {
         title: "Surat Pernyataan Nur Endang",
@@ -85,9 +85,9 @@ const cases = [
     category: "Arsip penyelesaian kasus",
     status: "Selesai — daftar hitam internal",
     summary: "Arsip dokumentasi identitas Siti Nurul Jaimah, identitas suami, dan formulir kerja sama reseller periode 2024–2025.",
-    chronology: "Kronologi lengkap belum dicantumkan. Lengkapi berdasarkan catatan dan bukti yang telah diverifikasi oleh pengelola.",
-    solution: "Rincian penyelesaian perlu dilengkapi berdasarkan tindakan yang benar-benar telah dilakukan oleh pengelola.",
-    outcome: "Status internal: selesai dan masuk daftar hitam internal Ratu Paket Lebaran. Pastikan dasar keputusan dan dokumentasi pendukung tersimpan.",
+    chronology: "-",
+    solution: "-",
+    outcome: "Status internal: selesai dan masuk daftar hitam internal Ratu Paket Lebaran.",
     documents: [
       {
         title: "KTP Siti Nurul Jaimah",
@@ -114,13 +114,13 @@ const cases = [
     category: "Arsip penyelesaian kasus",
     status: "Selesai — daftar hitam internal",
     summary: "Arsip dokumentasi formulir kerja sama reseller Ratu Paket Lebaran periode 2024–2025.",
-    chronology: "Dokumen formulir kerja sama reseller tersedia. Kronologi permasalahan perlu dilengkapi berdasarkan catatan dan bukti yang telah diverifikasi.",
-    solution: "Rincian penyelesaian perlu dilengkapi berdasarkan tindakan yang benar-benar telah dilakukan oleh pengelola.",
-    outcome: "Status internal: selesai dan masuk daftar hitam internal Ratu Paket Lebaran, sesuai keputusan pengelola. Simpan dasar keputusan dan dokumentasi pendukung secara aman.",
+    chronology: "Dokumen formulir kerja sama reseller tersedia.",
+    solution: "-",
+    outcome: "Status internal: selesai dan masuk daftar hitam internal Ratu Paket Lebaran.",
     documents: [
       {
         title: "KTP Teti Fitriawati",
-        description: "Dokumentasi identitas pihak terkait. Batasi akses dokumen ini kepada pihak yang berwenang.",
+        description: "Dokumentasi identitas pihak terkait.",
         src: "assets/kasus/ktpteti.png"
       },
       {
@@ -174,7 +174,7 @@ const galleryItems = [
   category: "video",
   type: "video",
   label: "VIDEO PERNYATAAN",
-  title: "Dokumentasi Pernyataan Sub Agen 2 Ida Varida",
+  title: "Dokumentasi Pernyataan Sub Agen 2 Ida Farida",
   description: "Rekaman dokumentasi pernyataan terkait penggunaan dana anggota dan reseller sebesar Rp263.032.000 serta rencana pengembalian dana pada 11 Maret 2025. Dokumentasi ini memuat pernyataan dalam rekaman dan bukan merupakan penetapan hukum.",
   src: "assets/galeri/vidpelaku.mp4"
 }
