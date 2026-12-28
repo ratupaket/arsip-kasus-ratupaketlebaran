@@ -393,14 +393,7 @@ function openCase(id) {
     <p>${escapeHTML(item.outcome)}</p>
 
     <h3>Dokumentasi kasus</h3>
-    <div class="case-documents">${documents}</div>
-
-    <div class="dialog-note">
-      Arsip ini merupakan catatan internal pengelola. Pastikan kronologi,
-      bukti, dan keputusan telah diperiksa. Batasi akses dokumen identitas
-      dan data pribadi hanya untuk pihak yang berwenang.
-    </div>
-  `;
+    <div class="case-documents">${documents}</div>=
 
   // Penanganan gambar dokumen yang tidak tersedia.
   dialogContent.querySelectorAll(".case-document img").forEach(img => {
